@@ -8,7 +8,7 @@ A decisão de desenvolver este projeto foi motivada pela crescente dificuldade e
 Um exemplo de software disponível no mercado é a Mottu, uma startup especializada em aluguel de motos e serviços logísticos.<br>
 
 4- Benefícios<br>
-* Mobilidade Uberna - O projeto oferece uma alternativa ágil e eficiente de transporte, especialmente em áreas urbanas onde o trânsito é intenso e o transporte público pode ser limitado ou congestionado. Isso ajuda a melhorar a mobilidade das pessoas, permitindo que elas se desloquem de forma mais rápida e conveniente.
-* Redução do Tráfego: Ao incentivar o uso de motos para deslocamentos individuais ou de curta distância, o projeto pode contribuir para a redução do volume de tráfego nas vias, aliviando congestionamentos e melhorando o fluxo de veículos.
-* Flexibilidade e Conveniência: Os usuários têm a flexibilidade de alugar uma moto conforme sua necessidade e conveniência, sem a necessidade de possuir ou manter um veículo próprio. Isso oferece liberdade de escolha e adaptação aos diferentes contextos de deslocamento.
+* **Mobilidade Urbana** - O projeto oferece uma alternativa ágil e eficiente de transporte, especialmente em áreas urbanas onde o trânsito é intenso e o transporte público pode ser limitado ou congestionado. Isso ajuda a melhorar a mobilidade das pessoas, permitindo que elas se desloquem de forma mais rápida e conveniente.
+* **Redução do Tráfego** - Ao incentivar o uso de motos para deslocamentos individuais ou de curta distância, o projeto pode contribuir para a redução do volume de tráfego nas vias, aliviando congestionamentos e melhorando o fluxo de veículos.
+* **Flexibilidade e Conveniência** - Os usuários têm a flexibilidade de alugar uma moto conforme sua necessidade e conveniência, sem a necessidade de possuir ou manter um veículo próprio. Isso oferece liberdade de escolha e adaptação aos diferentes contextos de deslocamento.
 * Geração de Emprego e Renda: O projeto pode criar oportunidades de emprego para motoristas de moto, bem como para profissionais envolvidos na manutenção e operação da plataforma de aluguel. Isso pode ter um impacto positivo na economia local.
