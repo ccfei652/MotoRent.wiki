@@ -4,6 +4,11 @@ Nosso projeto foca na otimização do setor de transporte, visando melhorar a mo
 2 - Justifique a escolha do projeto:<br>
 A decisão de desenvolver este projeto foi motivada pela crescente dificuldade enfrentada por muitas pessoas ao se locomoverem, devido ao congestionamento intenso nas vias e à superlotação dos transportes públicos. Para enfrentar esse desafio, nossa plataforma propõe oferecer uma alternativa viável através do aluguel de motos.<br>
 
+Fontes:<br>
+* [https://www.terra.com.br/noticias/infograficos/congestionamentos-sao-paulo/](https://www.terra.com.br/noticias/infograficos/congestionamentos-sao-paulo/)
+* [https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml](https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml)
+
+
 3 - Pesquisa de reuso: Apresente estudo de produtos de software já disponíveis no mercado que poderiam ser usados como referência para o desenvolvimento do seu produto:<br>
 Um exemplo de software disponível no mercado é a Mottu, uma startup especializada em aluguel de motos e serviços logísticos.<br>
 
