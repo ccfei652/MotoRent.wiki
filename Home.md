@@ -15,13 +15,11 @@ Fontes:<br>
 3 - Análise de reuso:<br>
 &nbsp;&nbsp;&nbsp;&nbsp; a. Utilizaremos o sistema do google maps para apresentar um mapa contendo os pontos de retirada das motos, assim o usuário irá saber quantos pontos estão próximos a ele e também quantas motos de cada tipo estão disponíveis.<br>
 &nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Sistema
-&nbsp;&nbsp;&nbsp;&nbsp; Técnica de reuso: Orientação a Serviços
 
 <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp; b. Utilizaremos o sistema de pagamento fornecido pela pagar.me, para poder processar o pagamento do aluguel da moto pela plataforma.<br>
 &nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Sistema
-&nbsp;&nbsp;&nbsp;&nbsp; Técnica de reuso: Orientação a Serviços
 
 <br>
 
