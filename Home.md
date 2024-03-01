@@ -1,3 +1,5 @@
+O projeto será uma plataforma para aluguel de motos, de baixo custo e alta rotatividade, com alugueis diários, semanais e mensais. Facilitando a mobilidade urbana, assim como outros benefícios citados abaixo.
+
 1 - Defina a área de atuação do seu projeto:<br>
 Nosso projeto foca na otimização do setor de transporte, visando melhorar a mobilidade urbana.<br>
 
@@ -10,9 +12,28 @@ Fontes:<br>
 * [https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml](https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml)
 * [https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml](https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml)
 
+3 - Análise de reuso:<br>
+&nbsp;&nbsp;&nbsp;&nbsp; a. Utilizaremos o sistema do google maps para apresentar um mapa contendo os pontos de retirada das motos, assim o usuário irá saber quantos pontos estão próximos a ele e também quantas motos de cada tipo estão disponíveis.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Sistema
+&nbsp;&nbsp;&nbsp;&nbsp; Técnica de reuso: Orientação a Serviços
 
-3 - Pesquisa de reuso: Apresente estudo de produtos de software já disponíveis no mercado que poderiam ser usados como referência para o desenvolvimento do seu produto:<br>
-Um exemplo de software disponível no mercado é a Mottu, uma startup especializada em aluguel de motos e serviços logísticos.<br>
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; b. Utilizaremos o sistema de pagamento fornecido pela pagar.me, para poder processar o pagamento do aluguel da moto pela plataforma.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Sistema
+&nbsp;&nbsp;&nbsp;&nbsp; Técnica de reuso: Orientação a Serviços
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; c. Reutilizaremos componentes por toda plataforma, como botões, inputs, cards, ícones, marcadores do mapa e menu de navegação.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Componentes
+&nbsp;&nbsp;&nbsp;&nbsp; Técnica de reuso: Desenvolvimento baseado em componentes
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; d. Reutilizaremos funções tanto no frontend quanto no backend da aplicação. Exemplos de funções: conexão com banco de dados, assim como escrita e leitura, funções de pesquisa de informações de unidades e disponibilidade de moto, assim como lógicas de formulário pelo frontend.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Funções
+&nbsp;&nbsp;&nbsp;&nbsp; Técnica de reuso: Padrões de projeto e Padrões de arquitetura.
 
 4- Benefícios<br>
 * **Mobilidade Urbana** - O projeto oferece uma alternativa ágil e eficiente de transporte, especialmente em áreas urbanas onde o trânsito é intenso e o transporte público pode ser limitado ou congestionado. Isso ajuda a melhorar a mobilidade das pessoas, permitindo que elas se desloquem de forma mais rápida e conveniente.
