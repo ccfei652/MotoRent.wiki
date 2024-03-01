@@ -6,8 +6,8 @@ A decisão de desenvolver este projeto foi motivada pela crescente dificuldade e
 Para enfrentar esse desafio, nossa plataforma propõe oferecer uma alternativa viável através do aluguel de motos.<br>
 
 Fontes:<br>
-* [https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml](https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml)
 * [https://www.terra.com.br/noticias/infograficos/congestionamentos-sao-paulo/](https://www.terra.com.br/noticias/infograficos/congestionamentos-sao-paulo/)
+* [https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml](https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml)
 * [https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml](https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml)
 
 
