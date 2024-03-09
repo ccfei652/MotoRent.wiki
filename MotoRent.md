@@ -13,7 +13,7 @@ Fontes:<br>
 * [https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml](https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml)
 * [https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml](https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml)
 
-## Onde posso retirar minha moto ?
+
 &nbsp;&nbsp;&nbsp;&nbsp; a. Utilizaremos o sistema do google maps para apresentar um mapa contendo os pontos de retirada das motos, assim o usuário irá saber quantos pontos estão próximos a ele e também quantas motos de cada tipo estão disponíveis.<br>
 &nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Sistema
 
@@ -34,7 +34,7 @@ Fontes:<br>
 &nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Funções
 &nbsp;&nbsp;&nbsp;&nbsp; Técnica de reuso: Padrões de projeto e Padrões de arquitetura.
 
-4- Benefícios<br>
+## Benefícios Oferecidos pela MotoRent
 * **Mobilidade Urbana** - O projeto oferece uma alternativa ágil e eficiente de transporte, especialmente em áreas urbanas onde o trânsito é intenso e o transporte público pode ser limitado ou congestionado. Isso ajuda a melhorar a mobilidade das pessoas, permitindo que elas se desloquem de forma mais rápida e conveniente.
 * **Redução do Tráfego** - Ao incentivar o uso de motos para deslocamentos individuais ou de curta distância, o projeto pode contribuir para a redução do volume de tráfego nas vias, aliviando congestionamentos e melhorando o fluxo de veículos.
 * **Flexibilidade e Conveniência** - Os usuários têm a flexibilidade de alugar uma moto conforme sua necessidade e conveniência, sem a necessidade de possuir ou manter um veículo próprio. Isso oferece liberdade de escolha e adaptação aos diferentes contextos de deslocamento.
