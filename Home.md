@@ -1,6 +1,6 @@
 ### Bem vindo a MotoRent !!
 
-O projeto será uma plataforma para aluguel de motos, de baixo custo e alta rotatividade, com alugueis diários, semanais e mensais, facilitando a mobilidade urbana, diminuindo o trânsito.
+Melhor plataforma para aluguel de motos, de baixo custo e alta rotatividade, com alugueis diários, semanais e mensais, facilitando a mobilidade urbana, diminuindo o trânsito.
 
 Nossas motos são ideais para o dia a dia da cidade, super econômicas e fáceis de conduzir.
 Baixe nosso aplicativo app e confira mais detalhes dos modelos e a disponibilidade na sua região.
