@@ -1,11 +1,10 @@
-# Descrição do Projeto
+## Descrição do Projeto
 
 O projeto será uma plataforma para aluguel de motos, de baixo custo e alta rotatividade, com alugueis diários, semanais e mensais. Facilitando a mobilidade urbana, assim como outros benefícios citados abaixo.
 
-1 - Defina a área de atuação do seu projeto:<br>
 Nosso projeto foca na otimização do setor de transporte, visando melhorar a mobilidade urbana.<br>
 
-2 - Justifique a escolha do projeto:<br>
+## Por que devemos utilizar o MotoRent ?
 A decisão de desenvolver este projeto foi motivada pela crescente dificuldade enfrentada por muitas pessoas ao se locomoverem, onde o trânsito passa a se tornar quilométrico e bate recordes à cada ano, de acordo com a [fonte número 1](https://www.terra.com.br/noticias/infograficos/congestionamentos-sao-paulo/), assim virando quase uma viagem à outra cidade. Devido à crescente da cidade, tanto territorial quanto populacional o número de veículos nas ruas aumentaram conforme podemos ver na [fonte número 2](https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml), assim o congestionamento intenso nas vias e à superlotação dos transportes públicos tornaram-se cada vez mais frequentes, o cenário dos transportes públicos tem sido uma opção, porém tem se tornado normal cenas de superlotação e acidentes nas linhas como evidência a [fonte número 3](https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml).<br> 
 Para enfrentar esse desafio, nossa plataforma propõe oferecer uma alternativa viável através do aluguel de motos.<br>
 
@@ -14,7 +13,7 @@ Fontes:<br>
 * [https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml](https://g1.globo.com/sp/sao-paulo/noticia/2023/09/14/com-1349-km-cidade-de-sp-bate-recorde-anual-de-transito-nesta-quinta-segundo-novo-metodo-de-medicao-da-cet.ghtml)
 * [https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml](https://g1.globo.com/fantastico/noticia/2023/05/14/atrasos-superlotacao-acidentes-veja-o-sufoco-de-quem-depende-de-trens-em-sao-paulo.ghtml)
 
-3 - Análise de reuso:<br>
+## Onde posso retirar minha moto ?
 &nbsp;&nbsp;&nbsp;&nbsp; a. Utilizaremos o sistema do google maps para apresentar um mapa contendo os pontos de retirada das motos, assim o usuário irá saber quantos pontos estão próximos a ele e também quantas motos de cada tipo estão disponíveis.<br>
 &nbsp;&nbsp;&nbsp;&nbsp; Nível de reuso: Sistema
 
