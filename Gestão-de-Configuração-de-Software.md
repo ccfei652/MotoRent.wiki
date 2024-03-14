@@ -23,3 +23,9 @@
 **Objetivo:** Criar e manter uma documentação detalhada do projeto, incluindo requisitos, especificações, diagramas de arquitetura e manuais do usuário, para garantir a compreensão e o sucesso contínuo do projeto.<br>
 **Descrição das Alterações:** Atualização da documentação para refletir as mudanças recentes no projeto, incluindo novos requisitos e funcionalidades.<br>
 **Responsável pela Revisão do IC:** Gerente de Projeto<br>
+
+### Componentes Reutilizáveis<br>
+**Autor:** Equipe de Design e Desenvolvimento<br>
+**Objetivo:** Fornecer um conjunto de componentes reutilizáveis, como botões, inputs, cards e ícones, para garantir consistência e eficiência no desenvolvimento da interface do usuário.<br>
+**Descrição das Alterações:** Adição de novos componentes reutilizáveis para melhorar a experiência do usuário.<br>
+**Responsável pela Revisão do IC:** Gerente de Design<br>
