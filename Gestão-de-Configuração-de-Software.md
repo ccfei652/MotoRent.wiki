@@ -12,4 +12,14 @@
 **Descrição das Alterações:** Adição de novas APIs, otimização de consultas ao banco de dados e correção de vulnerabilidades de segurança no código-fonte do backend.<br>
 **Responsável pela Revisão do IC:** Líder de Desenvolvimento Backend<br>
 
+### Configurações do Ambiente<br>
+**Autor:** Equipe de Operações de TI<br>
+**Objetivo:** Manter os arquivos de configuração do ambiente, como variáveis de ambiente e configurações do servidor, para garantir a consistência e o funcionamento adequado do sistema em diferentes ambientes (desenvolvimento, teste, produção, etc.).<br>
+**Descrição das Alterações:** Atualização das configurações do ambiente para refletir alterações nos requisitos de configuração.<br>
+**Responsável pela Revisão do IC:** Administrador de Sistemas<br>
 
+### Documentação do Projeto<br>
+**Autor:** Equipe de Gerenciamento de Projetos<br>
+**Objetivo:** Criar e manter uma documentação detalhada do projeto, incluindo requisitos, especificações, diagramas de arquitetura e manuais do usuário, para garantir a compreensão e o sucesso contínuo do projeto.<br>
+**Descrição das Alterações:** Atualização da documentação para refletir as mudanças recentes no projeto, incluindo novos requisitos e funcionalidades.<br>
+**Responsável pela Revisão do IC:** Gerente de Projeto<br>
