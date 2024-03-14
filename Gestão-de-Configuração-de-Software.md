@@ -8,7 +8,7 @@
 
 ### Código-fonte do Backend
 **Autor:** Equipe de Desenvolvimento Backend<br>
-**Objetivo: **Desenvolver e manter o código-fonte do lado do servidor, utilizando tecnologias com Java, Express e banco de dados, para fornecer lógica de negócios e interação com o banco de dados.<br>
+**Objetivo:** Desenvolver e manter o código-fonte do lado do servidor, utilizando tecnologias com Java, Express e banco de dados, para fornecer lógica de negócios e interação com o banco de dados.<br>
 **Descrição das Alterações:** Adição de novas APIs, otimização de consultas ao banco de dados e correção de vulnerabilidades de segurança no código-fonte do backend.<br>
 **Responsável pela Revisão do IC:** Líder de Desenvolvimento Backend<br>
 
