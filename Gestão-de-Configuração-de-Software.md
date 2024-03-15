@@ -29,3 +29,10 @@
 **Objetivo:** Fornecer um conjunto de componentes reutilizáveis, como botões, inputs, cards e ícones, para garantir consistência e eficiência no desenvolvimento da interface do usuário.<br>
 **Descrição das Alterações:** Adição de novos componentes reutilizáveis para melhorar a experiência do usuário.<br>
 **Responsável pela Revisão do IC:** Gerente de Design<br>
+
+# Critérios de Organização do Projeto<br>
+Repositórios Específicos: Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
+
+README Informativo: Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
+
+Histórico de Versões: Os diretórios deveram ter um "version_history" para registrar cada versão do item de configuração.<br>
