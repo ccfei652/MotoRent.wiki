@@ -35,13 +35,16 @@
 **Responsável pela Revisão do IC:** Gerente de Design<br>
 <br>
 <br>
-## Critérios de Organização do Projeto<br>
-**Repositórios Específicos:** Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
 
-**README Informativo:** Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
 
-**Histórico de Versões:** Os diretórios deveram ter um "version_history" para registrar cada versão do item de configuração.<br>
-<br>
-<br>
 ## Processo de controle de alterações<br>
 ![Processo de Alteração](https://github.com/ccfei652/MotoRent/assets/143043797/fa860eba-ca71-49e2-93e2-4f67b9b97c9d)
+
+
+<br>
+<br>
+## Critérios de Organização do Projeto<br>
+**Repositórios Específicos:** Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
+**README Informativo:** Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
+
+**Processo de versionamento:**Política copia-modifica-resolve. Utilizaremos Tags Git para Marcar Versões Específicas, como por exemplo 1.0, 1.1, 1.2...<br>
