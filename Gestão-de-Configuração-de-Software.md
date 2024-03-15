@@ -42,6 +42,7 @@ _Repositórios Específicos:_ Os repositórios serão separados no GitHub para c
 _README Informativo:_ Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
 
 _Processo de versionamento:_ Política copia-modifica-resolve. Utilizaremos Tags Git para Marcar Versões Específicas, como por exemplo 1.0, 1.1, 1.2...<br>
-
+<br>
+<br>
 ## Processo de controle de alterações<br>
 ![Processo de Alteração](https://github.com/ccfei652/MotoRent/assets/143043797/fa860eba-ca71-49e2-93e2-4f67b9b97c9d)
