@@ -37,7 +37,7 @@ _Responsável:_ Gerente de Design<br>
 <br>
 
 
-### Critérios de Organização do Projeto<br>
+### Critérios de Organização e Versionamento do Projeto<br>
 _Repositórios Específicos:_ Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
 _README Informativo:_ Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
 
