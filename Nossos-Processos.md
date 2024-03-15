@@ -8,4 +8,4 @@
 ## Especificação dos casos de Uso
 ### **UC-01** Gerenciar Autenticação<br>
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/df4b8af6-b3bd-4cd6-8c7a-fb121c33a695)
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/2968133f-d1e1-402d-a904-d219055770c5)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/060faa05-df01-495f-82d7-62f63fac30db)
