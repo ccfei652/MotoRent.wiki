@@ -1,16 +1,16 @@
 
 ## BPMNs 
-# AS/IS
+### AS/IS
 ![BPMN](https://github.com/ccfei652/MotoRent/assets/143043797/34caddc1-611c-4e13-b53c-6c76a093cd55)
 
 
-# Locação
+### Locação
 ![locacao](https://github.com/ccfei652/MotoRent/assets/143043797/a56f9a17-6dca-4492-b006-1613a01e6dd6)
 
-# Pagamento
+### Pagamento
 ![Pagamento](https://github.com/ccfei652/MotoRent/assets/143043797/f0c92618-fea6-49fe-bb4d-d5938ec5374f)
 
-# Retirada da Motocicleta
+### Retirada da Motocicleta
 ![retirada](https://github.com/ccfei652/MotoRent/assets/143043797/03a31caf-fe99-4cef-9b78-8a0ec20446ed)
 
 
