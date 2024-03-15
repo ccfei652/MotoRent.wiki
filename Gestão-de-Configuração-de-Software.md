@@ -43,8 +43,8 @@
 
 <br>
 <br>
-## Critérios de Organização do Projeto<br>
-**Repositórios Específicos:** Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
+### Critérios de Organização do Projeto<br>
+_Repositórios Específicos:_ Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
 **README Informativo:** Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
 
-**Processo de versionamento:**Política copia-modifica-resolve. Utilizaremos Tags Git para Marcar Versões Específicas, como por exemplo 1.0, 1.1, 1.2...<br>
+**Processo de versionamento:** Política copia-modifica-resolve. Utilizaremos Tags Git para Marcar Versões Específicas, como por exemplo 1.0, 1.1, 1.2...<br>
