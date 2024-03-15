@@ -31,8 +31,8 @@
 **Responsável pela Revisão do IC:** Gerente de Design<br>
 
 # Critérios de Organização do Projeto<br>
-Repositórios Específicos: Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
+**Repositórios Específicos:** Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
 
-README Informativo: Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
+**README Informativo:** Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
 
-Histórico de Versões: Os diretórios deveram ter um "version_history" para registrar cada versão do item de configuração.<br>
+**Histórico de Versões:** Os diretórios deveram ter um "version_history" para registrar cada versão do item de configuração.<br>
