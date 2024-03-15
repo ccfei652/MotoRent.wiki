@@ -13,6 +13,11 @@
 ### Retirada da Motocicleta
 ![retirada](https://github.com/ccfei652/MotoRent/assets/143043797/03a31caf-fe99-4cef-9b78-8a0ec20446ed)
 
+### Devolução da Motocicleta (Sem Renovação de plano)
+![devolucao_sem_renovacao](https://github.com/ccfei652/MotoRent/assets/143043797/708ad3d7-962c-4076-9c30-9564e13e9d4f)
+
+### Devolução da Motocicleta (Com Renovação de plano)
+![devolucao_com_renovacao](https://github.com/ccfei652/MotoRent/assets/143043797/40edac18-75ef-4343-b76b-7496dd0730bd)
 
 ## Requisitos Não Funcionais <br>
 **Disponibilidade do Sistema** <br>
