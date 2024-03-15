@@ -1,4 +1,4 @@
-# Itens de configuração de software
+## Itens de configuração de software
 
 ### Código-fonte do Frontend <br>
 **Autor:** Equipe de Desenvolvimento Frontend <br>
@@ -30,7 +30,7 @@
 **Descrição das Alterações:** Adição de novos componentes reutilizáveis para melhorar a experiência do usuário.<br>
 **Responsável pela Revisão do IC:** Gerente de Design<br>
 
-# Critérios de Organização do Projeto<br>
+## Critérios de Organização do Projeto<br>
 **Repositórios Específicos:** Os repositórios serão separados no GitHub para cada item de configuração (frontend, backend, documentação, etc.).<br>
 
 **README Informativo:** Cada repositório contem informações sobre o contexto e o processo de revisão.<br>
