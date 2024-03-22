@@ -1,10 +1,15 @@
-## BPMNs 
-### AS/IS
+## AS/IS
 ![BPMN](https://github.com/ccfei652/MotoRent/assets/143043797/34caddc1-611c-4e13-b53c-6c76a093cd55)
 
+## To BE
 
 ### Locação
-![locacao](https://github.com/ccfei652/MotoRent/assets/143043797/a56f9a17-6dca-4492-b006-1613a01e6dd6)
+Nome da tarefa - Locação da Motocicleta<br>
+Dados de entrada - Escolha de modelo da motocicleta, planos para locação <br>
+Sequência de atividades - Exibir modelos de motocicletas disponíveis para locação, Escolher Modelo de Motocicleta, Buscar Planos de locação para modelo escolhido, Exibição do Plano e Escolha de locação<br>
+Dados de saída - Modelo e Plano Escolhido<br>
+
+![locacao](https://github.com/ccfei652/MotoRent/assets/143043797/a56f9a17-6dca-4492-b006-1613a01e6dd6)<br>
 
 ### Pagamento
 ![Pagamento](https://github.com/ccfei652/MotoRent/assets/143043797/f0c92618-fea6-49fe-bb4d-d5938ec5374f)
