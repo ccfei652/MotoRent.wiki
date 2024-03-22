@@ -29,7 +29,7 @@ Facilitar a integração com outros serviços e sistemas de terceiros, como serv
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/c7522e55-05d5-45e9-a3ec-6ab054bb335d)
 
 ### **UC-02** Alugar Moto<br>
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/685a5e20-8918-41f9-8f64-1ff17baaf51f)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/1e9ae80d-e6d2-4a70-ba34-f47b5bcf1dc6)
 
 
 ### UC-04 Pagamento
