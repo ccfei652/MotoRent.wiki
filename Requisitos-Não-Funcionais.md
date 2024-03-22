@@ -1,4 +1,3 @@
-## Requisitos Não Funcionais <br>
 **Disponibilidade do Sistema** <br>
 Assegurar que a plataforma esteja disponível e acessível aos usuários durante a maior parte do tempo possível, minimizando o tempo de inatividade planejado e não planejado.<br>
 
