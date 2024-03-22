@@ -43,7 +43,7 @@ Desenvolver um código bem estruturado e modular que seja facilmente mantido, at
 Facilitar a integração com outros serviços e sistemas de terceiros, como serviços de mapeamento (por exemplo, Google Maps), sistemas de pagamento (por exemplo, Pagar.me) e provedores de serviços de transporte, para fornecer funcionalidades adicionais e uma experiência mais completa aos usuários<br>
 
 ## Diagrama de Casos de Uso
-![Diagrama Objeto](https://github.com/ccfei652/MotoRent/assets/143043797/558ecfca-c1a9-44e1-80d1-5be6afbd6e07)
+![Diagrama Objeto (2)](https://github.com/ccfei652/MotoRent/assets/143043797/d56a71da-7d29-437a-9a93-47873cba767b)
 
 ## Especificação dos casos de Uso
 ### **UC-01** Gerenciar Autenticação<br>
