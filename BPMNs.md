@@ -20,7 +20,7 @@ Dados de saída - N/A<br>
 Dados de entrada - Protocolo de Aluguel<br>
 Sequência de atividades - Demonstra protocolo de aluguel, busca protocolo, informa seguradora, entrega a motocicleta.<br>
 Dados de saída - N/A<br>
-![retirada](https://github.com/ccfei652/MotoRent/assets/143043797/03a31caf-fe99-4cef-9b78-8a0ec20446ed)
+![retirada](https://github.com/ccfei652/MotoRent/assets/143043797/fe55f13f-eb1e-44e2-9880-271e65bd9721)
 
 ### Devolução da Motocicleta (Sem Renovação de plano)
 Dados de entrada - Registro de devolução<br>
