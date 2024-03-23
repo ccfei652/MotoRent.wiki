@@ -12,3 +12,17 @@
 | H8 | Gestão de Frota          | Como administrador, desejo poder gerenciar a frota de motos disponíveis para aluguel.                         |
 | H9 | Relatórios de Utilização | Como administrador, desejo poder gerar relatórios de utilização para análise de desempenho do serviço.       |
 | H10| Notificações             | Como usuário, desejo receber notificações sobre minha reserva, pagamento e outras informações relevantes.     |
+
+## Prioridades do Backlog
+| ID | Título                       | Prioridade   |
+|----|------------------------------|--------------|
+| 1  | Cadastro do Usuário          | Muito Alta   |
+| 2  | Pesquisa de Motos Disponíveis | Alta        |
+| 3  | Reserva de Moto              | Muito Alta   |
+| 4  | Detalhes da Reserva          | Alta         |
+| 5  | Check-in e Check-out         | Alta         |
+| 6  | Pagamento                    | Muito Alta   |
+| 7  | Avaliação do Serviço         | Média        |
+| 8  | Gestão de Frota              | Alta         |
+| 9  | Relatórios de Utilização     | Baixa        |
+| 10 | Notificações                 | Alta         |
