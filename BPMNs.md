@@ -35,7 +35,12 @@ Dados de saída - Protocolo de Renovação<br>
 ![devolucao_com_renovacao](https://github.com/ccfei652/MotoRent/assets/143043797/40edac18-75ef-4343-b76b-7496dd0730bd)
 
 ### Cadastro e Login
-Dados de entrada - Documentos pessoais<br>
-Sequência de atividades - Registra conta, valida documentos, realiza registro<br>
-Dados de saída - Registro<br>
-![cadastro](https://github.com/ccfei652/MotoRent/assets/143043797/315ec337-9de2-44c5-9569-9f0de8bbcae0)
+Dados de entrada: <br>
+Login - Email e senha <br>
+Cadastro - Email, senha, CNH e comprovante de residência<br>
+Sequência de atividades: <br>
+Login - O cliente irá inserir seu email e sua senha na área de login, logo após o sistema do MotoRent irá validar se ambos estão corretos, com a validação positiva é realizado o login do mesmo, caso a validação seja negativa o sistema pede para que o cliente preencha os dados novamente.<br>
+Cadastro - O cliente irá inserir um email para cadastro, criar uma senha, enviar sua CNH frente e verso e um comprovante de residência. Após submeter o envio dos dados, o sistema realiza uma validação, caso a validação seja positiva o cadastro do cliente é realizado, caso a validação seja negativa o sistema pede para que o cliente preencha os dados novamente.<br>
+Dados de saída  <br>
+Mensagem de sucesso ou falha
+![Cadastro](https://github.com/ccfei652/MotoRent/assets/143043797/fb1771e8-6b40-48d6-878d-488f5cbdc65f)
