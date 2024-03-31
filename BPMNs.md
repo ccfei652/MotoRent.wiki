@@ -22,6 +22,7 @@ Dados de entrada - Protocolo de Aluguel<br>
 <br>
 Sequência de atividades - Cliente demonstra protocolo de aluguel, um funcionário da MotoRent valida o protocolo no sistema, caso o sistema encontre o protocolo, o sistema informa a seguradora sobre a retirada e o funcionário entrega a moto ao cliente. Caso o sistema não encontre o protocolo é informado o cliente que o protocolo não existe.
 <br>
+<br>
 Dados de saída - N/A<br>
 
 ![retirada](https://github.com/ccfei652/MotoRent/assets/143043797/fe55f13f-eb1e-44e2-9880-271e65bd9721)
@@ -30,7 +31,6 @@ Dados de saída - N/A<br>
 Dados de entrada - Intenção de não renovar o plano<br>
 <br>
 Sequência de atividades - Sistema enviai uma notificação de vencimento e cliente opta por não renovar. O cliente realiza a devolução da moto, um funcionário do MotoRent verifica a data de entrega e se existe multas. Após essa primeira validação, é verificado se a motocicleta possuí danos, caso tenha, a mesma é enviada para a seguradora para uma revisão e conserto, caso a motocicleta não tenha danos, é registrado no sistema a devolução da motocicleta. <br>
-<br>
 <br>
 Dados de saída - Registro de motocicleta como disponível para aluguel.
 
