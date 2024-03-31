@@ -24,8 +24,10 @@ Dados de saída - N/A<br>
 
 ### Devolução da Motocicleta (Sem Renovação de plano)
 Dados de entrada - Registro de devolução<br>
-Sequência de atividades - Enviar Lembrete de vencimento, registrar devolução de motocicleta;<br>
-Dados de saída - Registro de retorno<br>
+<br>
+Sequência de atividades - Sistema enviai uma notificação de vencimento e cliente opta por não renovar. O cliente realiza a devolução da moto, um funcionário do MotoRent verifica a data de entrega e se existe multas. Após essa primeira validação, é verificado se a motocicleta possuí danos, caso tenha, a mesma é enviada para a seguradora para uma revisão e conserto, caso a motocicleta não tenha danos, é registrado no sistema a devolução da motocicleta. <br>
+<br>
+Dados de saída - Registro de motocicleta como disponível para aluguel.<br>
 ![devolucao_sem_renovacao](https://github.com/ccfei652/MotoRent/assets/143043797/708ad3d7-962c-4076-9c30-9564e13e9d4f)
 
 ### Renovação de plano
