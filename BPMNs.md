@@ -11,9 +11,12 @@ Dados de saída - Modelo e Plano Escolhido<br>
 ![locacao](https://github.com/ccfei652/MotoRent/assets/143043797/a56f9a17-6dca-4492-b006-1613a01e6dd6)<br>
 
 ### Pagamento
-Dados de entrada - Forma de Pagamento<br>
-Sequência de atividades - Escolha a forma de Pagamento, Efetua pagamento e Processa Pagamento <br>
-Dados de saída - N/A<br>
+Dados de entrada - Forma de pagamento, como cartão de crédito/débito ou PIX<br>
+<br>
+Sequência de atividades - Cliente escolhe a forma de pagamento(cartão de crédito/débito ou PIX), após o preenchimento dos dados de pagamento o cliente submete o mesmo. O sistema da MotoRent recebe os dados de pagamento e enviar para o sistema do Pagar.me para que a transação seja realizada e validada.  <br>
+<br>
+Dados de saída - Confirmação de Pagamento<br>
+
 ![Pagamento](https://github.com/ccfei652/MotoRent/assets/143043797/f0c92618-fea6-49fe-bb4d-d5938ec5374f)
 
 ### Alugar Moto - Retirada da Motocicleta
