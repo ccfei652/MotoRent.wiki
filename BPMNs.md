@@ -6,6 +6,7 @@
 ### Alugar Moto
 Dados de entrada - Modelo da motocicleta e planos para locação 
 <br>
+<br>
 Sequência de atividades - O sistema exibi modelos de motocicletas disponíveis para locação para o cliente, o mesmo escolhe o modelo desejado, o sistema busca planos de locação para modelo escolhido, o cliente escolhe o plano e o sistema o redireciona para a etapa de pagamento.<br>
 <br>
 Dados de saída - Modelo e Plano Escolhido<br>
