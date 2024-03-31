@@ -29,10 +29,12 @@ Dados de saída - Registro de retorno<br>
 ![devolucao_sem_renovacao](https://github.com/ccfei652/MotoRent/assets/143043797/708ad3d7-962c-4076-9c30-9564e13e9d4f)
 
 ### Renovação de plano
-Dados de entrada - Renovação de plano<br>
-Sequência de atividades - Informar renovação de plano, registra devolução e estende seguro<br>
+Dados de entrada - Confirmação de renovação de plano<br>
+<br>
+Sequência de atividades - O sistema envia uma notificação antes do vencimento do plano, o cliente terá a opção de renovar ou não o mesmo. Caso o cliente optar pela renovação, o sistema registra a intenção do cliente, informa a seguradora e redireciona o cliente para a etapa de pagamento.<br>
+<br>
 Dados de saída - Protocolo de Renovação<br>
-![devolucao_com_renovacao](https://github.com/ccfei652/MotoRent/assets/143043797/40edac18-75ef-4343-b76b-7496dd0730bd)
+![renovacaoDePlano](https://github.com/ccfei652/MotoRent/assets/143043797/5e93c0a3-8808-4798-9f55-9e601f1c7afc)
 
 ### Cadastro e Login
 Dados de entrada: <br>
