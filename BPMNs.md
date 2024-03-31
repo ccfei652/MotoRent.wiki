@@ -17,7 +17,9 @@ Dados de saída - N/A<br>
 ![Pagamento](https://github.com/ccfei652/MotoRent/assets/143043797/f0c92618-fea6-49fe-bb4d-d5938ec5374f)
 
 ### Alugar Moto - Retirada da Motocicleta
+<br>
 Dados de entrada - Protocolo de Aluguel<br>
+<br>
 Sequência de atividades - Cliente demonstra protocolo de aluguel, um funcionário da MotoRent valida o protocolo no sistema, caso o sistema encontre o protocolo, o sistema informa a seguradora sobre a retirada e o funcionário entrega a moto ao cliente. Caso o sistema não encontre o protocolo é informado o cliente que o protocolo não existe.
 <br>
 Dados de saída - N/A<br>
