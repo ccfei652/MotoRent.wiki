@@ -13,7 +13,7 @@
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/bd61d5cd-3586-4437-87d8-08eb9eb9d561)
 
 ### UC-03 Renovação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/521b6877-6ac5-4637-b84b-0ea65e43d73b)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/4352b43b-cff6-4c9c-8f68-c7b86aed01a8)
 
 ### UC-04 Pagamento
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/9b1b3b6f-6b77-4b34-863d-9ce450820bde)
