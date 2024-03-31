@@ -38,9 +38,13 @@ Dados de saída - Protocolo de Renovação<br>
 Dados de entrada: <br>
 Login - Email e senha <br>
 Cadastro - Email, senha, CNH e comprovante de residência<br>
+<br>
 Sequência de atividades: <br>
+<br>
 Login - O cliente irá inserir seu email e sua senha na área de login, logo após o sistema do MotoRent irá validar se ambos estão corretos, com a validação positiva é realizado o login do mesmo, caso a validação seja negativa o sistema pede para que o cliente preencha os dados novamente.<br>
+<br>
 Cadastro - O cliente irá inserir um email para cadastro, criar uma senha, enviar sua CNH frente e verso e um comprovante de residência. Após submeter o envio dos dados, o sistema realiza uma validação, caso a validação seja positiva o cadastro do cliente é realizado, caso a validação seja negativa o sistema pede para que o cliente preencha os dados novamente.<br>
+<br>
 Dados de saída  <br>
 Mensagem de sucesso ou falha
 ![Cadastro](https://github.com/ccfei652/MotoRent/assets/143043797/fb1771e8-6b40-48d6-878d-488f5cbdc65f)
