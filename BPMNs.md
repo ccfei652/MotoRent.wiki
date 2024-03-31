@@ -3,7 +3,7 @@
 
 ## To BE
 
-### Locação da Motocicleta
+### Alugar Moto
 Dados de entrada - Escolha de modelo da motocicleta, planos para locação <br>
 Sequência de atividades - Exibir modelos de motocicletas disponíveis para locação, Escolher Modelo de Motocicleta, Buscar Planos de locação para modelo escolhido, Exibição do Plano e Escolha de locação<br>
 Dados de saída - Modelo e Plano Escolhido<br>
@@ -16,7 +16,7 @@ Sequência de atividades - Escolha a forma de Pagamento, Efetua pagamento e Proc
 Dados de saída - N/A<br>
 ![Pagamento](https://github.com/ccfei652/MotoRent/assets/143043797/f0c92618-fea6-49fe-bb4d-d5938ec5374f)
 
-### Retirada da Motocicleta
+### Alugar Moto - Retirada da Motocicleta
 Dados de entrada - Protocolo de Aluguel<br>
 Sequência de atividades - Demonstra protocolo de aluguel, busca protocolo, informa seguradora, entrega a motocicleta.<br>
 Dados de saída - N/A<br>
