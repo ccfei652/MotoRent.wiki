@@ -4,11 +4,13 @@
 ## To BE
 
 ### Alugar Moto
-Dados de entrada - Escolha de modelo da motocicleta, planos para locação <br>
-Sequência de atividades - Exibir modelos de motocicletas disponíveis para locação, Escolher Modelo de Motocicleta, Buscar Planos de locação para modelo escolhido, Exibição do Plano e Escolha de locação<br>
+Dados de entrada - Modelo da motocicleta e planos para locação 
+<br>
+Sequência de atividades - O sistema exibi modelos de motocicletas disponíveis para locação para o cliente, o mesmo escolhe o modelo desejado, o sistema busca planos de locação para modelo escolhido, o cliente escolhe o plano e o sistema o redireciona para a etapa de pagamento.<br>
+<br>
 Dados de saída - Modelo e Plano Escolhido<br>
 
-![locacao](https://github.com/ccfei652/MotoRent/assets/143043797/a56f9a17-6dca-4492-b006-1613a01e6dd6)<br>
+![aluguelDeMoto](https://github.com/ccfei652/MotoRent/assets/143043797/33a1877f-024c-4d0c-bef7-e08a0805f9fa)
 
 ### Pagamento
 Dados de entrada - Forma de pagamento, como cartão de crédito/débito ou PIX<br>
