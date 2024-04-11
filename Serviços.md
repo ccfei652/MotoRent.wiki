@@ -1,6 +1,5 @@
- Serviço Pagamento
 
-| Tarefa                    | Realiza Pagamento                    |
+| Tarefa                    | Serviço Pagamento                    |
 |---------------------------|--------------------------------------|
 | Entidade                  |  Pagamento                           | 
 | Utilitários               | Obter Forma de Pagamento; Inserir Pagamento; Inserir Forma de Pagamento |
