@@ -1,5 +1,5 @@
  Serviço Pagamento
-|---------------------------|--------------------------------------|---------------------------|
+
 | Função                    | Descrição                            | Categoria                |
 |---------------------------|--------------------------------------|---------------------------|
 | Obter forma de pagamento  | Obtém a forma de pagamento selecionada pelo cliente.   | Entidade |
