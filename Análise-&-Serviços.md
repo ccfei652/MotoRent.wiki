@@ -23,8 +23,8 @@
 | Serviço Candidato | Operação Candidata              | Cenário de Reuso               | Gaps                        |
 |-------------------|--------------------------------|--------------------------------|-----------------------------|
 | Pagamento         | Obter Forma de pagamento       | Operação não existente        | Deve ser desenvolvida      |
-                   | Inserir Pagamento              | Reuso possível                |                             |
-                   | Inserir Dados de Pagamento     | Reuso possível                |                             |
+|                   | Inserir Pagamento              | Reuso possível                |                             |
+|                   | Inserir Dados de Pagamento     | Reuso possível                |                             |
 | Renovação         | Enviar Notificação de Renovação| Operação não existente        | Deve ser desenvolvida      |
 |                   | Obter Plano de Locação         | Operação não existente        | Deve ser desenvolvida      |
 |                   | Inserir Intenção de Renovação  | Operação não existente        | Deve ser desenvolvida      |
