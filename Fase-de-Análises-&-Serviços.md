@@ -1,3 +1,9 @@
+### Operações Candidata
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/9af88a19-1993-41c0-be6d-b07c77e0b60a)
+
+
+
+
 ### Serviço Pagamento
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/9bedbeb4-fa82-4495-be0c-c6d91cb81cd8)
 
@@ -20,7 +26,7 @@
 
 
 ## Camada de Abstração
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/706924e4-de5f-449f-9b13-3d2bf49a1998)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/bf6a1b80-cd04-49fe-acf6-e12cc0446a29)
 
 
 ## Tabela de Reuso
