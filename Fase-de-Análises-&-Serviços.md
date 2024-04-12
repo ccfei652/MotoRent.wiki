@@ -32,24 +32,24 @@
 ## Tabela de Reuso
 | Serviço Candidato | Operação Candidata              | Cenário de Reuso               | Gaps                        |
 |-------------------|--------------------------------|--------------------------------|-----------------------------|
-| Pagamento         | Obter Forma de pagamento       | Operação não existente        | Deve ser desenvolvida      |
-|                   | Inserir Pagamento              | Reuso possível                |                             |
-|                   | Inserir Dados de Pagamento     | Reuso possível                |                             |
-| Renovação         | Enviar Notificação de Renovação| Operação não existente        | Deve ser desenvolvida      |
-|                   | Obter Plano de Locação         | Operação não existente        | Deve ser desenvolvida      |
-|                   | Inserir Intenção de Renovação  | Operação não existente        | Deve ser desenvolvida      |
-|                   | Obter Intenção de renovação    | Operação não existente        | Deve ser desenvolvida      |
-|                   | Enviar Renovação para Seguradora | Operação não existente      | Deve ser desenvolvida      |
-|                   | Inserir Renovação              | Operação não existente        | Deve ser desenvolvida      |
-| Locação           | Consultar Modelos de Motocicletas | Operação não existente     | Deve ser desenvolvida      |
-|                   | Consultar Planos de Locação    | Operação não existente        | Deve ser desenvolvida      |
-|                   | Inserir Modelo de Motocicleta  | Operação não existente        | Deve ser desenvolvida      |
-|                   | Inserir Plano de Locação       | Operação não existente        | Deve ser desenvolvida      |
-|                   | Buscar Protocolo de Aluguel    | Operação não existente        | Deve ser desenvolvida      |
-|                   | Inserir Protocolo de Aluguel   | Operação não existente        | Deve ser desenvolvida      |
-|                   | Aplicar Seguro                 | Operação não existente        | Deve ser desenvolvida      |
-|                   | Registrar entrega de motocicleta | Operação não existente       | Deve ser desenvolvida      |
-|                   | Inserir Locação                | Operação não existente        | Deve ser desenvolvida      |
-| Cliente           | Inserir Cliente                | Operação não existente        | Deve ser desenvolvida      |
-|                   | Obter Dados Cliente            | Operação não existente        | Deve ser desenvolvida      |
-|                   | Validar Dados Cliente          | Operação não existente        | Deve ser desenvolvida      |
+| Pagamento         | Obter Forma de pagamento       | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Inserir Forma de Pagamento     | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Enviar Notificação Pagar.me    | Reuso possível               |Deve ser desenvolvida                             |
+| Renovação         | Enviar Notificação de Renovação| Reuso possível                 |Deve ser desenvolvida                             |
+|                   | Obter Intenção de Renovação    | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Enviar Notificação para Seguro | Reuso possível                 |Deve ser desenvolvida                             |
+| Locação           | Obter Modelos de Motocicletas  | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Obter Planos de Locação        | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Inserir Modelo de Motocicleta  | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Inserir Plano de Locação       | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Registrar entrega de motocicleta | Operação não existente                |Deve ser desenvolvida                             |
+|                   | Registrar Data Início da Locação | Operação não existente                |Deve ser desenvolvida                             |
+|                   | Registrar Data Fim da Locação  | Operação não existente                 |Deve ser desenvolvida                             |
+| Cliente           | Obter Dados Cliente            | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Inserir Dados Cliente          | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Atualizar Dados Cliente       | Operação não existente                 |Deve ser desenvolvida                             |
+| Motocicleta       | Obter Dados Moto               | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Cadastrar Moto                 | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Atualizar Dados Moto          | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Deletar Moto                   | Operação não existente                 |Deve ser desenvolvida                             |
+
