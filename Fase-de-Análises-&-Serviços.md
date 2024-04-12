@@ -1,5 +1,5 @@
 ### Serviço Pagamento
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/e4aa6366-70ec-4fcc-a27d-00e4847b606f)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/9bedbeb4-fa82-4495-be0c-c6d91cb81cd8)
 
 
 ### Serviço Renovação
