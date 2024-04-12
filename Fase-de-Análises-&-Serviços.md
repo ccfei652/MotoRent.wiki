@@ -26,7 +26,7 @@
 
 
 ## Camada de Abstração
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/bf6a1b80-cd04-49fe-acf6-e12cc0446a29)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/1f2eced0-b7fd-4566-a0a5-5aa80f8d16d6)
 
 
 ## Tabela de Reuso
