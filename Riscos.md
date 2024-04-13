@@ -1,4 +1,4 @@
-## Lista de Riscos:
+## Lista de Riscos
 
 **Risco - Pessoas (Cliente, Equipe, Mercado):**
 * Cliente não sentir segurança em anexar sua CNH no sistema de cadastro, assim gerando baixa demanda. **(Cliente)**
