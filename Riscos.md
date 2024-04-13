@@ -16,7 +16,7 @@
 * Bugs ou falhas no pagamento ou sistema de gerenciamento de frota podem levar a problemas de funcionalidade, segurança ou desempenho, . **(Software)**
 
 
-## Tabela de Riscos
+## Tabela de Riscos Priorizados
 | ID     | Risco                                                                                                                                                                          | Probabilidade | Impacto      | Importância |
 |--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------|-------------|
 | RISK1  | Cliente não sentir segurança em anexar sua CNH no sistema de cadastro, assim gerando baixa demanda. (Cliente)                                                                   | Média         | Alto         | Alto        |
