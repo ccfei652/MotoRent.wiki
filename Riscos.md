@@ -1,3 +1,3 @@
 ## Lista de Riscos:
 
-**Risco - Pessoas (Cliente, Equipe, Mercado):**
+### **Risco - Pessoas (Cliente, Equipe, Mercado):**
