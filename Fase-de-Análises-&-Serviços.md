@@ -17,7 +17,7 @@
 
 
 ### Serviço Motocicleta
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/ee022b6b-40c1-4dd6-8d13-9ad453e450fa)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/821aa726-6dc0-4b1f-b08a-8a483b8be9d5)
 
 
 ### Serviço Locação
