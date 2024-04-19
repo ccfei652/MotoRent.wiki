@@ -21,8 +21,11 @@
 
 
 ### Serviço Locação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/81dce68a-3d51-4907-8307-3e34a96554c1)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/ccdc2e06-dca2-47dc-bb48-c5c3ae93c3a0)
 
+
+### Serviço Notificação
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/74b87782-791d-46dc-a454-3757fd347fcf)
 
 
 ## Camada de Abstração
