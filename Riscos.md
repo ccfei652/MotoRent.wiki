@@ -12,7 +12,7 @@
 
 **Risco - Tecnologia (experiência com a tecnologia, hardware e software):**
 * Vulnerabilidades de segurança, como ataques de hackers ou vazamento de dados de clientes, podem comprometer a confiança dos usuários e resultar em danos à reputação da empresa. **(Experiência com a tecnologia)**
-* Dificuldades técnicas no desenvolvimento de aplicativos móveis multiplataforma podem causar atrasos no lançamento ou resultar em um aplicativo com desempenho inadequado. **(Experiência com a tecnologia)**
+* Indisponibilidade do sistema por conta de falta de escalabilidade
 * Bugs ou falhas no pagamento ou sistema de gerenciamento de frota podem levar a problemas de funcionalidade, segurança ou desempenho, . **(Software)**
 
 
