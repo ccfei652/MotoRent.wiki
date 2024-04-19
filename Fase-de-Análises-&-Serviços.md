@@ -8,20 +8,18 @@
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/e7382ffe-9cba-4ae2-b4b4-154ecb7a29ac)
 
 
-### Serviço Renovação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/55160148-fc98-40a3-9af6-b08c529b6de6)
-
 
 ### Serviço Cliente
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/d6ac7717-4cea-4374-bf8d-ab5c835c13d0)
 
 
 ### Serviço Motocicleta
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/821aa726-6dc0-4b1f-b08a-8a483b8be9d5)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/8ff7935d-b5ce-4488-9ee5-4d1566eee3a8)
+
 
 
 ### Serviço Locação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/ccdc2e06-dca2-47dc-bb48-c5c3ae93c3a0)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/efb8970a-dcb8-480c-9d6b-2f301d8189cd)
 
 
 ### Serviço Notificação
