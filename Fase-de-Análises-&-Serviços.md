@@ -10,7 +10,7 @@
 
 
 ### Serviço Cliente
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/d6ac7717-4cea-4374-bf8d-ab5c835c13d0)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/82b4befb-ff91-4b6a-86f0-0fc183f625de)
 
 
 ### Serviço Motocicleta
