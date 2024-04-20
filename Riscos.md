@@ -2,18 +2,19 @@
 
 **Risco - Pessoas (Cliente, Equipe, Mercado):**
 * Cliente não sentir segurança em anexar sua CNH no sistema de cadastro, assim gerando baixa demanda. **(Cliente)**
-* A Seguradora não monitorar as motos locadas, devido alto custo ou análise de mercado notando algum tipo de desvantagem. **(Mercado)**
+* Não conseguir fechar uma parceria com alguma Seguradora, devido alto custo ou análise de mercado notando algum tipo de desvantagem. **(Mercado)**
 * Concessionária não aceitar o contrato para fornecer as motos para locação. **(Mercado)**
+* Algum membro da equipe não estar comprometido com o projeto. **(Equipe)**
 
 **Risco - Projeto (requisitos, processo, orçamento, cronograma):**
-* Dificuldades na integração do MotoRent com sistemas de terceiros, como o sistema da Pagar.me (intermediação entre cliente e pagamento) ou Google Maps, podem causar problemas de funcionamento e experiência do usuário. **(Requisitos)**
-* Alto custo na utilização dos serviços terceiros, tais como o plano de monitoramento da Seguradora, quanto mais utilizado maior o custo, assim ultrapassando o orçamento. **(Orçamento)**
+* Indisponibilidade dos 3 tipos de motocicleta. **(Requisitos)**
+* Alto custo na utilização dos serviços terceiros, tais como o planos da Seguradora e Concessionária para o fornecimento de motocicletas. **(Orçamento)**
 * Escopo mal definido ou em constante mudança pode levar a atrasos no cronograma e aumento dos custos do projeto. **(Cronograma)**
 
 **Risco - Tecnologia (experiência com a tecnologia, hardware e software):**
-* Vulnerabilidades de segurança, como ataques de hackers ou vazamento de dados de clientes, podem comprometer a confiança dos usuários e resultar em danos à reputação da empresa. **(Experiência com a tecnologia)**
-* Indisponibilidade do sistema por conta de falta de escalabilidade
-* Bugs ou falhas no pagamento ou sistema de gerenciamento de frota podem levar a problemas de funcionalidade, segurança ou desempenho, . **(Software)**
+* Vulnerabilidades de segurança, como ataques de hackers ou vazamento de dados de clientes. **(Experiência com a tecnologia)**
+* Indisponibilidade do sistema por falta de escalabilidade de recurso. **(Hardware)**
+* Bugs ou falhas no pagamento, por oscilações com o gateway da Pagar.me levando à problemas da funcionalidade, segurança ou desempenho. **(Software)**
 
 
 ## Tabela de Riscos Priorizados
