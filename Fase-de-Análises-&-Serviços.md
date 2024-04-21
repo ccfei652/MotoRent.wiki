@@ -1,11 +1,11 @@
 ## Operações Candidata
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/a70f74a8-b37a-40a3-9718-ece3c0f19bcf)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/a380a5e2-ecb6-43f8-91e9-52a9746e270a)
 
 
 
 
 ### Serviço Pagamento
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/e7382ffe-9cba-4ae2-b4b4-154ecb7a29ac)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/36871a87-8e9d-44d8-a5fd-0b0838aa78f3)
 
 
 
@@ -19,7 +19,7 @@
 
 
 ### Serviço Locação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/db8233eb-304c-44d3-82a9-9e219ca8b31e)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/676eb2c2-bd45-4864-ab7e-391b010000a8)
 
 
 ### Serviço Notificação
@@ -35,6 +35,7 @@
 |-------------------|--------------------------------|--------------------------------|-----------------------------|
 | Pagamento         | Obter Forma de pagamento       | Operação não existente                 |Deve ser desenvolvida                             |
 |                   | Inserir Forma de Pagamento     | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Validar Pagamento    | Operação não existente                 |Deve ser desenvolvida                             |
 |                   | Enviar Notificação Pagar.me    | Reuso possível               |Deve ser desenvolvida                             |
 | Renovação         | Enviar Notificação de Renovação| Reuso possível                 |Deve ser desenvolvida                             |
 |                   | Obter Intenção de Renovação    | Operação não existente                 |Deve ser desenvolvida                             |
