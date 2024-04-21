@@ -1,5 +1,5 @@
 ## Operações Candidata
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/9af88a19-1993-41c0-be6d-b07c77e0b60a)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/a70f74a8-b37a-40a3-9718-ece3c0f19bcf)
 
 
 
@@ -19,7 +19,7 @@
 
 
 ### Serviço Locação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/efb8970a-dcb8-480c-9d6b-2f301d8189cd)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/db8233eb-304c-44d3-82a9-9e219ca8b31e)
 
 
 ### Serviço Notificação
@@ -46,6 +46,8 @@
 |                   | Registrar entrega de motocicleta | Operação não existente                |Deve ser desenvolvida                             |
 |                   | Registrar Data Início da Locação | Operação não existente                |Deve ser desenvolvida                             |
 |                   | Registrar Data Fim da Locação  | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Atualizar Data Fim da Locação  | Operação não existente                 |Deve ser desenvolvida                             |
+|                   | Atualizar Data Início da Locação  | Operação não existente                 |Deve ser desenvolvida                             |
 | Cliente           | Obter Dados Cliente            | Operação não existente                 |Deve ser desenvolvida                             |
 |                   | Inserir Dados Cliente          | Operação não existente                 |Deve ser desenvolvida                             |
 |                   | Atualizar Dados Cliente       | Operação não existente                 |Deve ser desenvolvida                             |
