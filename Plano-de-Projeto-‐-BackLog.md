@@ -3,14 +3,14 @@
 | ID | Funcionalidade           | Descrição de Histórias                                                                                         |
 |----|--------------------------|---------------------------------------------------------------------------------------------------------------|
 | H1 | Cadastro do Cliente      | Como um Cliente, desejo poder me cadastrar no sistema de aluguel de motos para acessar os serviços oferecidos. |
-| H1 | Login do Cliente         | Como um Cliente, desejo poder realizar o Login no sistema de aluguel de motos para acessar os serviços oferecidos. |
-| H2 | Pagamento                | Como Cliente, desejo poder pagar pelo aluguel da moto de forma segura e conveniente.                         |
-| H3 | Visualizar Motos disponíveis para Locação   | Como Cliente, desejo poder visualizar as motos disponíveis para locação                         |
-| H4 | Visualizar Planos disponíveis para Locação   | Como Cliente, desejo poder visualizar os planos disponíveis para locação                         |
-| H5 | Escolher Motos disponíveis para Locação   | Como Cliente, desejo poder escolher as motos disponíveis para locação                         |
-| H6 | Escolher Planos disponíveis para Locação   | Como Cliente, desejo poder escolher os planos disponíveis para locação                         |
-| H7 | Protocolo de Aluguel  | Como Cliente, desejo receber um protocolo de aluguel com as informações da locação                      |
-| H8 | Renovação de Plano de locação   | Como Cliente, desejo poder realizar a renovação do plano de locação de uma motocicleta                         |
+| H2 | Login do Cliente         | Como um Cliente, desejo poder realizar o Login no sistema de aluguel de motos para acessar os serviços oferecidos. |
+| H3 | Pagamento                | Como Cliente, desejo poder pagar pelo aluguel da moto de forma segura e conveniente.                         |
+| H4 | Visualizar Motos disponíveis para Locação   | Como Cliente, desejo poder visualizar as motos disponíveis para locação                         |
+| H5 | Visualizar Planos disponíveis para Locação   | Como Cliente, desejo poder visualizar os planos disponíveis para locação                         |
+| H6 | Escolher Motos disponíveis para Locação   | Como Cliente, desejo poder escolher as motos disponíveis para locação                         |
+| H7 | Escolher Planos disponíveis para Locação   | Como Cliente, desejo poder escolher os planos disponíveis para locação                         |
+| H8 | Protocolo de Aluguel  | Como Cliente, desejo receber um protocolo de aluguel com as informações da locação                      |
+| H9 | Renovação de Plano de locação   | Como Cliente, desejo poder realizar a renovação do plano de locação de uma motocicleta                         |
 
 ## Prioridades do Backlog
 | ID | Título                       | Prioridade   | Pontos de história |
