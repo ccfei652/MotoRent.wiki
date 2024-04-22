@@ -54,3 +54,16 @@
 | Vulnerabilidades de segurança, como ataques de hackers ou vazamento de dados de clientes.                     | Experiência com a tecnologia | Possibilidade de violação da segurança dos dados dos clientes, resultando em perda de confiança e danos à reputação. | - Implementar medidas de segurança robustas, como criptografia de dados e protocolos de segurança avançados.  - Realizar testes de segurança regulares e auditorias externas. |
 | Indisponibilidade do sistema por falta de escalabilidade de recursos.                                           | Hardware                 | Falta de escalabilidade dos recursos pode resultar em indisponibilidade do sistema durante picos de uso.   | - Realizar análise de capacidade e implementar soluções escaláveis para o sistema, como serviços em nuvem.  - Monitorar constantemente o desempenho do sistema e fazer ajustes conforme necessário. |
 | Bugs ou falhas no pagamento, por oscilações com o gateway da Pagar.me levando à problemas da funcionalidade, segurança ou desempenho. | Software | Problemas relacionados ao processamento de pagamentos podem afetar a funcionalidade, segurança e desempenho do sistema. | - Realizar testes rigorosos de integração com o gateway de pagamento.  - Estabelecer protocolos de resposta a incidentes para lidar rapidamente com problemas de pagamento. |
+
+### Monitoramento do risco com serviços
+
+|   ID    |   Risco                                                                                     |           Serviços           |
+|---------|---------------------------------------------------------------------------------------------|------------------------------|
+| RISK1   | Cliente não sentir segurança em anexar sua CNH no sistema de cadastro, assim gerando baixa demanda. | Cliente                      |
+| RISK2   | Não conseguir fechar uma parceria com alguma Seguradora, devido alto custo ou análise de mercado notando algum tipo de desvantagem. | Serviço de locação           |
+| RISK3   | Concessionária não aceitar o contrato para fornecer as motos para locação.                 | Serviço de locação           |
+| RISK5   | Indisponibilidade dos 3 tipos de motocicleta.                                               | Serviço de locação           |
+| RISK6   | Alto custo na utilização dos serviços terceiros, tais como o planos da Seguradora e Concessionária para o fornecimento de motocicletas. | Serviço de Locação           |
+| RISK8   | Vulnerabilidades de segurança, como ataques de hackers ou vazamento de dados de clientes. | Serviço Cliente e Pagamento  |
+| RISK10  | Bugs ou falhas no pagamento, por oscilações com o gateway da Pagar.me levando à problemas da funcionalidade, segurança ou desempenho. | Serviço de pagamento         |
+
