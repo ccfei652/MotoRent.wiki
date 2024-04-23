@@ -61,7 +61,7 @@
 
 |   ID    |   Risco                                                                                     |           Serviços           |
 |---------|---------------------------------------------------------------------------------------------|------------------------------|
-| RISK1   | Cliente não sentir segurança em anexar sua CNH no sistema de cadastro, assim gerando baixa demanda. | Cliente                      |
+| RISK1   | Cliente não sentir segurança em anexar sua CNH no sistema de cadastro, assim gerando baixa demanda. | Serviço Cliente                      |
 | RISK2   | Não conseguir fechar uma parceria com alguma Seguradora, devido alto custo ou análise de mercado notando algum tipo de desvantagem. | Serviço de locação           |
 | RISK3   | Concessionária não aceitar o contrato para fornecer as motos para locação.                 | Serviço de locação           |
 | RISK5   | Indisponibilidade dos 3 tipos de motocicleta.                                               | Serviço de locação           |
