@@ -1,8 +1,8 @@
 ## Cronograma
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/3c98cd6d-c7d5-4853-9191-8ff9e1be8162)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/f2d4c0ff-26f5-4918-b7b9-b7a7a40e7f30)
 
 
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/3ea65568-53eb-4740-96e2-534abd8a73b0)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/65e76262-fb71-48cf-b67d-b0b430640a6d)
 
 
 ## Quadro Sprint 1 - Trello
