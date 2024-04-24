@@ -10,6 +10,14 @@
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/c95948d1-1760-4ea1-a81f-134346dd73e9)
 
 
+
+## Estimativas do Projeto ‐ Custos
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/63eb89f2-1711-41d4-9848-ac7bccafde63)
+
+
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/a2b8420f-1aec-474f-aa6d-ffdc4a3df6d0)
+
+
 ## Backlog do Produto
 
 | ID | Funcionalidade           | Descrição de Histórias                                                                                              |  Pontos de história |
