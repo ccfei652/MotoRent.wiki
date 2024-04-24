@@ -1,4 +1,4 @@
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/8c867fc6-1e07-4853-9b26-0f95e640b44c)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/63eb89f2-1711-41d4-9848-ac7bccafde63)
 
 
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/f6278edd-dbe6-42e2-9957-ff0108b5cdb2)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/a2b8420f-1aec-474f-aa6d-ffdc4a3df6d0)
