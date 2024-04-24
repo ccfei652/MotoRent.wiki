@@ -1,7 +1,7 @@
 ## Backlog do Produto
 
 | ID | Funcionalidade           | Descrição de Histórias                                                                                              |  Pontos de história |
-|----|--------------------------|---------------------------------------------------------------------------------------------------------------      | 
+|----|--------------------------|---------------------------------------------------------------------------------------------------------------      | --------------------|
 | H1 | Cadastro do Cliente      | Como um Cliente, desejo poder me cadastrar no sistema de aluguel de motos para acessar os serviços oferecidos.      | 3 |
 | H2 | Login do Cliente         | Como um Cliente, desejo poder realizar o Login no sistema de aluguel de motos para acessar os serviços oferecidos.  | 3 |
 | H3 | Pagamento                | Como Cliente, desejo poder pagar pelo aluguel da moto de forma segura e conveniente.                                | 5 |
