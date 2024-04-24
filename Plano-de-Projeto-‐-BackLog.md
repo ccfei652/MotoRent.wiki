@@ -8,10 +8,9 @@
 | H4 | Visualizar Motos disponíveis para Locação   | Como Cliente, desejo poder visualizar as motos disponíveis para locação                         |
 | H5 | Visualizar Planos disponíveis para Locação   | Como Cliente, desejo poder visualizar os planos disponíveis para locação                         |
 | H6 | Escolher Motos disponíveis para Locação   | Como Cliente, desejo poder escolher as motos disponíveis para locação                         |
-| H7 | Escolher Planos disponíveis para Locação   | Como Cliente, desejo poder escolher os planos disponíveis para locação                         |
-| H8 | Visualizar local de retirada da Motocicleta   | Como Cliente, desejo poder visualizar o local de retirada da Motocicleta Alugada     |                 
-| H9 | Protocolo de Aluguel  | Como Cliente, desejo receber um protocolo de aluguel com as informações da locação                      |
-| H10 | Renovação de Plano de locação   | Como Cliente, desejo poder realizar a renovação do plano de locação de uma motocicleta                        |
+| H7 | Escolher Planos disponíveis para Locação   | Como Cliente, desejo poder escolher os planos disponíveis para locação                         |             
+| H8 | Protocolo de Aluguel  | Como Cliente, desejo receber um protocolo de aluguel com as informações da locação                      |
+| H9 | Renovação de Plano de locação   | Como Cliente, desejo poder realizar a renovação do plano de locação de uma motocicleta                        |
 
 ## Prioridades do Backlog
 | ID | Título                       | Prioridade   | Pontos de história |
