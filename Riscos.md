@@ -56,6 +56,21 @@
 | Indisponibilidade do sistema por falta de escalabilidade de recursos.                                                | Hardware               | Falta de escalabilidade dos recursos pode resultar em indisponibilidade do sistema durante picos de uso. | Realizar análise de capacidade e processamento do sistema, verificar a possibilidade de implementar serviços em nuvem. Monitorar o desempenho e realizar testes de estresse do sistema. |
 | Bugs ou falhas no pagamento, por oscilações com o gateway da Pagar.me levando à problemas da funcionalidade, segurança ou desempenho. | Software               | Problemas relacionados ao processamento de pagamentos podem afetar a funcionalidade, segurança e desempenho do sistema. | Realizar testes de integração com o gateway de pagamento da Pagar.me para diversos cenários, verificar possíveis bugs e gaps na integração.                                            |
 
+## Tabela de Plano de Contingência
+
+| Fonte       | Risco                                                                                                    | Plano de Contingência                                                                                 |
+|-------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| Cliente     | Cliente não sentir segurança em anexar sua CNH no sistema de cadastro, assim gerando baixa demanda.   | Desenvolver um template que passe segurança em relação à dados contendo um aviso de criptografia do documento |
+| Mercado     | Não conseguir fechar uma parceria com alguma Seguradora, devido alto custo ou análise de mercado notando algum tipo de desvantagem. | Não contratar o serviço de seguros                                                                   |
+| Mercado     | Concessionária não aceitar o contrato para fornecer as motos para locação.                              | Buscar parceria com loja de usados                                                                   |
+| Equipe      | Algum membro da equipe não estar comprometido com o projeto.                                            | Contratar novos membros                                                                               |
+| Requisitos  | Indisponibilidade de um dos 3 tipos de motocicleta.                                                     | Ofertar apenas os disponíveis                                                                         |
+| Orçamento   | Alto custo na utilização dos serviços terceiros, tais como o planos da Seguradora e Concessionária para o fornecimento de motocicletas. | Buscar patrocinadores e subisidiários                                                                 |
+| Cronograma  | Escopo mal definido ou em constante mudança pode levar a atrasos no cronograma e aumento dos custos do projeto. | "Mudar o escopo do projeto. Atualizar os prazos do cronograma."                                        |
+| Experiência com a tecnologia | Vulnerabilidades de segurança, como ataques de hackers ou vazamento de dados de clientes.           | Contratar empresa terceira especializada em segurança de dados                                        |
+| Hardware    | Indisponibilidade do sistema por falta de escalabilidade de recurso.                                     | Criar alertas automáticos para evitar problemas                                                       |
+| Software    | Bugs ou falhas no pagamento, por oscilações com o gateway da Pagar.me levando à problemas da funcionalidade, segurança ou desempenho. | Desenvolver uma tela alertando o erro e pedir para o cliente tentar mais tarde                       |
+
 
 ## Monitoramento do risco com serviços
 
