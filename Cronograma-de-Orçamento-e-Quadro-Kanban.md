@@ -7,7 +7,7 @@
 
 ## Quadro Sprint 1 - Trello
 
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/c95948d1-1760-4ea1-a81f-134346dd73e9)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/72840abe-691a-400b-9c59-fe1b6615fb45)
 
 
 
