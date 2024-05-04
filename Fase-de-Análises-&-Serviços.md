@@ -1,11 +1,13 @@
 ## Operações Candidata
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/a380a5e2-ecb6-43f8-91e9-52a9746e270a)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/83f718e2-1b5b-4dea-8d0b-5502588ab15d)
+
 
 
 
 
 ### Serviço Pagamento
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/36871a87-8e9d-44d8-a5fd-0b0838aa78f3)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/333158bf-bff5-4b1d-bb60-b55c42cb185b)
+
 
 
 
@@ -19,7 +21,12 @@
 
 
 ### Serviço Locação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/676eb2c2-bd45-4864-ab7e-391b010000a8)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/5ba88d95-fb95-4cdd-b8bf-4e91f39154b1)
+
+
+### Serviço Plano
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/970d1592-f084-499c-af5f-25eb5a9cbbc9)
+
 
 
 ### Serviço Notificação
