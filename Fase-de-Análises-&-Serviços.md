@@ -6,7 +6,8 @@
 
 
 ### Serviço Pagamento
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/333158bf-bff5-4b1d-bb60-b55c42cb185b)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/52e56caa-1c03-4c14-a527-88f0fc54ab00)
+
 
 
 
