@@ -1,5 +1,5 @@
 ### Esquema de Mensagens dos serviços
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/c2390be0-6dc5-4a8f-a2e9-387814337429)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/fde08e9e-a025-4a9e-92f1-27836e9e7d6c)
 
 ### Interface dos Serviços
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/ad92ebe1-b35f-409a-96bb-574df4f55326)
