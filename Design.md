@@ -1,16 +1,25 @@
-### Esquema de Mensagens dos serviços
+## Esquema de Mensagens dos serviços
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/fde08e9e-a025-4a9e-92f1-27836e9e7d6c)
 
-### Interface dos Serviços
+## Interface dos Serviços
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/ad92ebe1-b35f-409a-96bb-574df4f55326)
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/b180afc9-f080-45d2-b827-c14a2b5a54a9)
 
 
-### Diagrama de Classes
+## Diagrama de Classes
 ![serviços de TI (1)](https://github.com/ccfei652/MotoRent/assets/143043797/679f55df-6d7f-4dcb-8f4a-d19033d1c8fe)
 
 
-### SLA's das Operações dos Serviços
-# Serviço Cliente
+## SLA's das Operações dos Serviços
+###  Serviço Cliente
+Disponibilidade: 24 horas por dia, 7 dias por semana.
+Tempo de Resposta: 800ms
+
+###  Serviço Motocicleta
+Disponibilidade: 24 horas por dia, 7 dias por semana.
+Tempo de Resposta: 1s
+
+###  Serviço Cliente
 Disponibilidade: 24 horas por dia, 7 dias por semana.
 Tempo de Resposta:800ms
+
