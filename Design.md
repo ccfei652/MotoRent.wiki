@@ -11,3 +11,6 @@
 
 
 ### SLA's das Operações dos Serviços
+# Serviço Cliente
+Disponibilidade: 24 horas por dia, 7 dias por semana.
+Tempo de Resposta:800ms
