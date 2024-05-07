@@ -11,15 +11,30 @@
 
 
 ## SLA's das Operações dos Serviços
-###  Serviço Cliente
-Disponibilidade: 24 horas por dia, 7 dias por semana.
+###  Serviço Cliente - Todos os Métodos
+Disponibilidade: 24 horas por dia, 7 dias por semana.<br>
 Tempo de Resposta: 800ms
 
-###  Serviço Motocicleta
-Disponibilidade: 24 horas por dia, 7 dias por semana.
+###  Serviço Motocicleta - Todos os Métodos
+Disponibilidade: 24 horas por dia, 7 dias por semana.<br>
 Tempo de Resposta: 1s
 
-###  Serviço Cliente
-Disponibilidade: 24 horas por dia, 7 dias por semana.
-Tempo de Resposta:800ms
+###  Serviço Cliente - Todos os Métodos
+Disponibilidade: 24 horas por dia, 7 dias por semana. <br>
+Tempo de Resposta: 950ms
 
+###  Serviço Pagamento - Todos os Métodos
+Disponibilidade: 24 horas por dia, 7 dias por semana. <br>
+Tempo de Resposta: 700ms
+
+###  Serviço Plano - Todos os Métodos
+Disponibilidade: 24 horas por dia, 7 dias por semana. <br>
+Tempo de Resposta: 1s
+
+###  Serviço Notificação - Todos os Métodos
+Disponibilidade: 24 horas por dia, 7 dias por semana. <br>
+Tempo de Resposta: 5s
+
+###  Serviço Locação - Todos os Métodos
+Disponibilidade: 24 horas por dia, 7 dias por semana. <br>
+Tempo de Resposta: 900ms
