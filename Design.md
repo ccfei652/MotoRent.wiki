@@ -2,7 +2,7 @@
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/c2390be0-6dc5-4a8f-a2e9-387814337429)
 
 ### Interface dos Serviços
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/5d31bb1c-f381-4a0b-b969-4478f3e45182)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/ad92ebe1-b35f-409a-96bb-574df4f55326)
 ![image](https://github.com/ccfei652/MotoRent/assets/143043797/b180afc9-f080-45d2-b827-c14a2b5a54a9)
 
 
