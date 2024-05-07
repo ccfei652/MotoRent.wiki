@@ -1,5 +1,5 @@
 ## Operações Candidata
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/83f718e2-1b5b-4dea-8d0b-5502588ab15d)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/364d86e3-b775-44c3-96ae-39c0322bb611)
 
 
 
@@ -22,7 +22,7 @@
 
 
 ### Serviço Locação
-![image](https://github.com/ccfei652/MotoRent/assets/143043797/5ba88d95-fb95-4cdd-b8bf-4e91f39154b1)
+![image](https://github.com/ccfei652/MotoRent/assets/143043797/5c6af383-5147-48d6-9925-15df32c9825d)
 
 
 ### Serviço Plano
