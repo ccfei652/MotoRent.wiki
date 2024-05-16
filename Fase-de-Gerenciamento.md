@@ -3,10 +3,10 @@
 **Operação: Obter Dados de Locação**
 
 **Métrica:**
-- Tempo Médio para Obter Dados de Locação deve ser de 2 segundos.
+- Tempo Médio para Obter Dados de Locação deve ser de 900 milisegundos.
 
 **Alerta:**
-- Enviar um alerta para o e-mail da equipe de suporte caso o tempo médio para obter dados de locação ultrapassar 3 segundos.
+- Enviar um alerta para o e-mail da equipe de suporte caso o tempo médio para obter dados de locação ultrapassar 900 milisegundos.
 
 **Possível Incidência:**
 - Sobrecarga no sistema de gerenciamento de dados ou problemas de conexão com o banco de dados.
@@ -35,7 +35,7 @@
 **Operação: Registrar Locação**
 
 **Métrica:**
-- Tempo Médio de Resposta para Registrar uma Locação deve ser de 1 segundo.
+- Tempo Médio de Resposta para Registrar uma Locação deve ser de 900 milisegundos.
 
 **Alerta:**
 - Enviar um alerta se o tempo médio de resposta para registrar uma locação exceder 5 segundos.
