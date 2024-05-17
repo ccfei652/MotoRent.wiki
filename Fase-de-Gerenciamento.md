@@ -41,3 +41,15 @@
 
 **Ação Corretiva:**
 - Realizar análise de desempenho do sistema, ajustar a configuração do servidor, otimizar código ou implementar caching de dados.
+
+
+---
+### Métricas de Negócio
+
+**Taxa de Utilização das Motocicletas:** Esta métrica mede a proporção de tempo em que as motocicletas estão sendo utilizadas em comparação com o tempo total disponível. Uma alta taxa de utilização indica uma demanda saudável pelo serviço e eficiência na operação.
+
+**Taxa de Conversão de Locações Online:** Essa métrica calcula a proporção de visitantes do site ou usuários do aplicativo que realizam uma locação online em relação ao total de visitantes ou usuários. Uma alta taxa de conversão indica uma boa usabilidade da plataforma online e uma eficaz jornada do usuário, contribuindo para mais reservas e receitas.
+
+**Tempo Médio de Processamento de Locações:** Essa métrica avalia o tempo médio que leva desde o início do processo de locação até a sua conclusão. Um tempo de processamento curto indica eficiência operacional e uma experiência do cliente rápida e ágil.
+
+**Índice de Satisfação do Cliente:** Esta métrica é obtida por meio de pesquisas de satisfação do cliente ou avaliações pós-locação. Ela mede o nível de satisfação dos clientes com o serviço prestado, incluindo aspectos como a qualidade das motocicletas, a facilidade de uso da plataforma de locação, a clareza dos contratos, entre outros. Um alto índice de satisfação do cliente é fundamental para garantir a fidelidade do cliente e uma reputação positiva para o serviço de locação.
