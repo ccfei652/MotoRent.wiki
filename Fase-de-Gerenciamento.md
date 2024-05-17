@@ -4,13 +4,13 @@
 - Tempo médio de operações: Medir o tempo de resposta para todas as operações do serviço de locação, assegurando que o tempo de resposta esteja dentro do SLA de 900ms.
 
 **Alerta:**
-- Enviar um e-mail alertando a performance para a equipe de suporte caso o tempo médio para obter dados de locação ultrapassar exceder 900ms.
+- Enviar um e-mail alertando a performance para a equipe de suporte, caso o tempo médio para obter dados de locação ultrapassar exceder 900ms.
 
 **Possível Incidência:**
 - Gerar TimeOut nas aplicações, gerando um efeito cascata.
 
 **Ação Corretiva:**
-- Verificar logs e realizar uma análise de desempenho para identificar gargalos afim de otimizar o código.
+- Analisar e otimizar o código do serviço, verificar a infraestrutura de rede e, se necessário, escalar os recursos de hardware.
 
 ---
 
@@ -37,7 +37,7 @@
 - Exibir um alerta crítico no dashboard de gerenciamento e enviar um e-mail de alerta para a equipe de suporte caso a disponibilidade cair abaixo de 99,9%.
 
 **Possível Incidência:**
-- Queda na disponibilidade da API, tornando o serviço indisponível para os usuários.
+- Queda na disponibilidade da API, tornando o serviço indisponível para os usuários gerando assim uma desistência na locação por parte do cliente.
 
 **Ação Corretiva:**
 - Realizar análise de desempenho do sistema, ajustar a configuração do servidor, otimizar código ou implementar caching de dados.
