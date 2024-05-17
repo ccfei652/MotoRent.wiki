@@ -4,7 +4,7 @@
 - Tempo médio de operações: Medir o tempo de resposta para todas as operações do serviço de locação, assegurando que o tempo de resposta esteja dentro do SLA de 900ms.
 
 **Alerta:**
-- Enviar um e-mail de alerta para a equipe de suporte caso o tempo médio para obter dados de locação ultrapassar exceder 900ms.
+- Enviar um e-mail alertando a performance para a equipe de suporte caso o tempo médio para obter dados de locação ultrapassar exceder 900ms.
 
 **Possível Incidência:**
 - Gerar TimeOut nas aplicações, gerando um efeito cascata.
